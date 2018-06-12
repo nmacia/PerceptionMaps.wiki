@@ -1,0 +1,1 @@
+The study is not only an introspective view of the city but also a way to communicate with the public administration and unveil inherent problems of the space we share. 
